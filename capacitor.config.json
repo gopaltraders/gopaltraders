@@ -1,0 +1,26 @@
+{
+  "appId": "com.gopaltraders.app",
+  "appName": "Gopal Traders",
+  "webDir": "www",
+  "server": {
+    "url": "https://gopal-traders.onrender.com",
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "launchAutoHide": true,
+      "backgroundColor": "#5B2BC9",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "backgroundColor": "#5B2BC9",
+      "style": "DARK",
+      "overlaysWebView": false
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "appName": "Gopal Traders",
   "webDir": "www",
   "server": {
-    "url": "https://gopal-traders.onrender.com",
+    "url": "https://gopaltraders.onrender.com",
     "androidScheme": "https",
     "cleartext": false
   },
